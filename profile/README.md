@@ -12,9 +12,9 @@ AppActor verifies purchases with Apple and Google and keeps customer access up t
 | :--- | :--- | :--- |
 | [iOS · Swift](https://github.com/appactor/appactor-ios-sdk) | `AppActor` | [Configure](https://appactor.com/docs/ios/installation) · [Purchases and recovery](https://appactor.com/docs/ios/purchases-and-recovery) |
 | [Android · Kotlin](https://github.com/appactor/appactor-android-sdk) | `com.appactor.sdk:appactor-android` | [Configure](https://appactor.com/docs/android/installation) · [Purchases and recovery](https://appactor.com/docs/android/purchases-and-recovery) |
-| [Flutter · Dart](https://github.com/appactor/appactor-flutter-sdk) | `appactor_flutter` | [Configure](https://appactor.com/docs/flutter/installation) · [Purchases and recovery](https://appactor.com/docs/flutter/purchases-and-recovery) |
-| [React Native · TypeScript](https://github.com/appactor/appactor-react-native-sdk) | `appactor-react-native` | [Configure](https://appactor.com/docs/react-native/installation) · [Purchases and recovery](https://appactor.com/docs/react-native/purchases-and-recovery) |
-| [Capacitor · TypeScript](https://github.com/appactor/appactor-capacitor-sdk) | `appactor-capacitor` | [Installation and usage](https://github.com/appactor/appactor-capacitor-sdk#installation) |
+| [Flutter · Dart](https://github.com/appactor/appactor-flutter-sdk) | [`appactor`](https://pub.dev/packages/appactor) | [Configure](https://appactor.com/docs/flutter/installation) · [Purchases and recovery](https://appactor.com/docs/flutter/purchases-and-recovery) |
+| [React Native · TypeScript](https://github.com/appactor/appactor-react-native-sdk) | [`@appactor/react-native`](https://www.npmjs.com/package/@appactor/react-native) | [Configure](https://appactor.com/docs/react-native/installation) · [Purchases and recovery](https://appactor.com/docs/react-native/purchases-and-recovery) |
+| [Capacitor · TypeScript](https://github.com/appactor/appactor-capacitor-sdk) | [`@appactor/capacitor`](https://www.npmjs.com/package/@appactor/capacitor) | [Installation and usage](https://github.com/appactor/appactor-capacitor-sdk#installation) |
 
 ## Work with an AI coding agent
 
