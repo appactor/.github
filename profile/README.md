@@ -6,18 +6,19 @@ AppActor verifies purchases with Apple and Google and keeps customer access up t
 
 ## Integrate the SDK
 
-[Connect your stores](https://appactor.com/docs/connect-stores), [set up your products](https://appactor.com/docs/catalog-and-sdk-key-setup) and [install the SDK](https://appactor.com/docs/install-sdk). Then follow the guide for your platform.
+[Connect your stores](https://appactor.com/docs/connect-stores), [set up your products](https://appactor.com/docs/catalog-and-sdk-key-setup) and choose your platform below. Each repository includes its own setup guide.
 
 | Platform | Package | Guides |
 | :--- | :--- | :--- |
-| iOS · Swift | `AppActor` | [Configure](https://appactor.com/docs/ios/installation) · [Purchases and recovery](https://appactor.com/docs/ios/purchases-and-recovery) |
-| Android · Kotlin | `com.appactor:appactor-android` | [Configure](https://appactor.com/docs/android/installation) · [Purchases and recovery](https://appactor.com/docs/android/purchases-and-recovery) |
-| Flutter · Dart | `appactor_flutter` | [Configure](https://appactor.com/docs/flutter/installation) · [Purchases and recovery](https://appactor.com/docs/flutter/purchases-and-recovery) |
-| React Native · TypeScript | `appactor-react-native` | [Configure](https://appactor.com/docs/react-native/installation) · [Purchases and recovery](https://appactor.com/docs/react-native/purchases-and-recovery) |
+| [iOS · Swift](https://github.com/appactor/appactor-ios-sdk) | `AppActor` | [Configure](https://appactor.com/docs/ios/installation) · [Purchases and recovery](https://appactor.com/docs/ios/purchases-and-recovery) |
+| [Android · Kotlin](https://github.com/appactor/appactor-android-sdk) | `com.appactor:appactor-android` | [Configure](https://appactor.com/docs/android/installation) · [Purchases and recovery](https://appactor.com/docs/android/purchases-and-recovery) |
+| [Flutter · Dart](https://github.com/appactor/appactor-flutter-sdk) | `appactor_flutter` | [Configure](https://appactor.com/docs/flutter/installation) · [Purchases and recovery](https://appactor.com/docs/flutter/purchases-and-recovery) |
+| [React Native · TypeScript](https://github.com/appactor/appactor-react-native-sdk) | `appactor-react-native` | [Configure](https://appactor.com/docs/react-native/installation) · [Purchases and recovery](https://appactor.com/docs/react-native/purchases-and-recovery) |
+| [Capacitor · TypeScript](https://github.com/appactor/appactor-capacitor-sdk) | `appactor-capacitor` | [Installation and usage](https://github.com/appactor/appactor-capacitor-sdk#installation) |
 
 ## Work with an AI coding agent
 
-Give your agent the [documentation index](https://appactor.com/llms.txt) to look up SDK calls without workspace access. To inspect your product catalog or check a customer’s entitlements, [connect the AppActor MCP server](https://appactor.com/docs/llms).
+The [AppActor AI Toolkit](https://github.com/appactor/appactor-ai-toolkit) includes integration guides for Claude Code and Codex. Give your agent the [documentation index](https://appactor.com/llms.txt) to look up SDK calls without workspace access. To inspect your product catalog or check a customer’s entitlements, [connect the AppActor MCP server](https://appactor.com/docs/llms).
 
 ## Get help
 
